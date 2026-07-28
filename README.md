@@ -1797,7 +1797,7 @@ Lưu trong:
 
 ```yaml
 project:
-  name: annotium
+  name: test_project
   languages:
     - dart
     - kotlin
@@ -1836,7 +1836,7 @@ Nên hỗ trợ tốt ba profile:
 
 1. Agent project bằng Python.
 2. Flutter/Dart.
-3. Laravel/PHP.
+3. Golang.
 
 ---
 
